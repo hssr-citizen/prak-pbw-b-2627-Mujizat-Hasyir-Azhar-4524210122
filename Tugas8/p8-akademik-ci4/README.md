@@ -11,7 +11,7 @@ PEMROGRAMAN BERBASIS WEB
 
 <br>
 
-<img src="../asset/logo_up.png" width="300">
+<img src="Gambar/logo.png" width="300">
 
 <br><br>
 
