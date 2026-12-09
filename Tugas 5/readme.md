@@ -15,7 +15,7 @@ Ari Wibowo, S.Kom., M.Kom., C. Pro</p>
 <br>
 
 <p><b>Disusun Oleh:</b><br>
-Joanne Trixie Isaura <br> 4524210109</p>
+Mujizat Hasyir Azhar <br> 4524210122</p>
 
 <br>
 <br>
